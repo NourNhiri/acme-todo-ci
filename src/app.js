@@ -22,7 +22,7 @@ function send(res, status, data) {
   res.end(JSON.stringify(data));
 }
 
-functio createApp(store) {
+function createApp(store) {
   return http.createServer(async (req, res) => {
     const url = new URL(req.url, 'http://localhost');
 
