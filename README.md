@@ -20,4 +20,5 @@ Jij zet een pipeline op die elke wijziging automatisch test en een image publice
 | `HOST` | `127.0.0.1` | Adres waarop de server luistert. |
 | `PORT` | `3000` | Poort waarop de server luistert. |
 
+f
 Endpoints: `GET /api/todos` en `POST /api/todos` (JSON-body met `title`).
